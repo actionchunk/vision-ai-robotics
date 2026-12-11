@@ -17,7 +17,7 @@ exclude: ["Gemfile", "Gemfile.lock", "LICENSE-just-the-class", "README.md", "ven
 remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
   - jekyll-remote-theme
-color_scheme: light
+color_scheme: bitsnavy
 search_enabled: true
 heading_anchors: true
 permalink: pretty
