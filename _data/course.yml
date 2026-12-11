@@ -1,0 +1,27 @@
+# ---------------------------------------------------------------------------
+# Course details shown across the site. Replace every "TBA" or "#" when known.
+# A link left as "#" shows up on the site as "link coming soon".
+# ---------------------------------------------------------------------------
+code: "TBA"                       # course number from the timetable
+title: "Vision AI for Industrial Applications"
+short_title: "Vision AI for Robotics"
+institute: "BITS Pilani, Pilani Campus"
+semester: "Second Semester 2026-27"
+start_date: "TBA"                 # first lecture, e.g. "Mon 11 Jan 2027"
+end_date: "TBA"
+
+lectures: "TBA (3 lectures a week)"   # e.g. "Mon / Wed / Fri, 10:00–10:50"
+lecture_room: "TBA"
+lab_slot: "TBA"
+lab_room: "TBA"
+office_hours: "Announced in class, or by prior appointment via email"
+
+# Where students go for things a static website cannot do
+links:
+  classroom: "#"        # Google Classroom (or LMS) — submissions, grades
+  classroom_code: "TBA" # class join code
+  forum: "#"            # Q&A forum (Classroom stream, Piazza, Ed, ...)
+  github_classroom: "#" # GitHub Classroom invite for lab code
+  youtube_playlist: "#" # YouTube playlist of lecture recordings
+  project_form: "#"     # Google Form for case-study team registration
+  huggingface_org: "#"  # Hugging Face organisation for course datasets/models

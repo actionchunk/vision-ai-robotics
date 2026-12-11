@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------------------
+# VIDEOS. Add one entry per video; it appears on the Videos & demos page.
+#   section: lab-demo | hardware | lecture | case-study
+#   url:     the YouTube link (leave "" until uploaded: a placeholder box shows)
+# Lecture recordings can also go straight into _data/schedule.yml (video: ...).
+# ---------------------------------------------------------------------------
+- section: hardware
+  title: "SO-101 tour: leader and follower arms, motors and cameras"
+  url: ""
+- section: hardware
+  title: "Calibrating the SO-101 with LeRobot"
+  url: ""
+- section: lab-demo
+  title: "E1 demo: scripted pick-and-place from an ArUco marker"
+  url: ""
+- section: lab-demo
+  title: "E2 demo: sorting good and defective parts with a YOLO detector"
+  url: ""
+- section: lab-demo
+  title: "E3 demo: \"pick the scratched washer\" with a VLM and open-vocabulary detector"
+  url: ""
+- section: lab-demo
+  title: "E4 demo: recording 50 demonstrations and running an ACT policy"
+  url: ""
+- section: lab-demo
+  title: "E5 demo: one SmolVLA policy following several instructions"
+  url: ""
+- section: lab-demo
+  title: "E6 demo: PCB reject handling driven by a VLM"
+  url: ""
