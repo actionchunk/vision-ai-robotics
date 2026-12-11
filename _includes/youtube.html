@@ -1,0 +1,22 @@
+{%- comment -%}
+  Usage: {% include youtube.html url="https://www.youtube.com/watch?v=VIDEO_ID" title="..." %}
+  Accepts watch?v=, youtu.be/ and /embed/ links. Empty url shows a placeholder box.
+{%- endcomment -%}
+{%- assign yt = include.url | default: "" -%}
+{%- assign vid = "" -%}
+{%- if yt contains "watch?v=" -%}
+  {%- assign vid = yt | split: "watch?v=" | last | split: "&" | first -%}
+{%- elsif yt contains "youtu.be/" -%}
+  {%- assign vid = yt | split: "youtu.be/" | last | split: "?" | first -%}
+{%- elsif yt contains "/embed/" -%}
+  {%- assign vid = yt | split: "/embed/" | last | split: "?" | first -%}
+{%- endif -%}
+{%- if vid != "" -%}
+<div class="video-embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/{{ vid }}" title="{{ include.title | escape }}"
+    loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+    allowfullscreen></iframe>
+</div>
+{%- else -%}
+<div class="video-placeholder">Video coming soon{% if include.title %}: {{ include.title }}{% endif %}</div>
+{%- endif -%}

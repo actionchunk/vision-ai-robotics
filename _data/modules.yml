@@ -1,0 +1,74 @@
+# The six modules (same numbers as the approved handout). Lecture counts total 42.
+# "color" is the label colour used on the schedule: blue, green, purple, yellow, red, grey.
+- id: M1
+  title: Introduction to Vision AI, Industrial Inspection and Robotic Manipulation
+  lectures: "L1–L5"
+  color: blue
+  outcome: >-
+    Analyze and apply principles of industrial vision systems, image acquisition and
+    machine vision workflows for automated inspection, and describe the
+    perception–reasoning–action loop of a robotic manipulator.
+  topics: >-
+    Industrial vision systems and machine vision in manufacturing; imaging hardware (cameras,
+    lenses, illumination); digital images; inspection workflows; anatomy of a manipulator;
+    a map of today's VLM and VLA systems.
+  reading: "T1 ch. 1–2; Corke ch. 1"
+- id: M2
+  title: Computer Vision Fundamentals and 3D Geometry for Robots
+  lectures: "L6–L11"
+  color: green
+  outcome: >-
+    Analyze and implement computer vision algorithms for feature extraction, segmentation and
+    industrial image analysis, and calibrate cameras to recover pose and depth for a robot.
+  topics: >-
+    Colour spaces, filtering, thresholding, morphology, edges and features with OpenCV;
+    pinhole model, intrinsics and extrinsics, calibration, ArUco/AprilTag fiducials, PnP pose,
+    stereo and depth cameras, point clouds.
+  reading: "T1 ch. 3, 7, 11–12; T3; R1; R3"
+- id: M3
+  title: AI and Deep Learning for Vision Systems
+  lectures: "L12–L19"
+  color: purple
+  outcome: >-
+    Design, train and evaluate deep learning models (CNNs, detectors, segmenters and vision
+    transformers) for defect detection, object recognition and industrial inspection.
+  topics: >-
+    ML fundamentals, neural networks, CNNs, transfer learning; YOLO detection; semantic and
+    instance segmentation; SAM 2; Vision Transformers; DINOv2 features; explainable and
+    trustworthy AI for inspection.
+  reading: "T2 ch. 6, 9; R2; R4; Prince ch. 10, 12"
+- id: M4
+  title: Vision-Guided Robotics and Robot Learning
+  lectures: "L20–L25"
+  color: yellow
+  outcome: >-
+    Integrate cameras with a robot arm (hand–eye calibration, eye-in-hand and eye-to-hand) and
+    train imitation-learning policies from teleoperated demonstrations.
+  topics: >-
+    Kinematics in brief and URDF; hand–eye calibration; classical grasp-and-place; teleoperation
+    and LeRobot datasets; behaviour cloning; ACT; Diffusion Policy; evaluation by success rate.
+  reading: "Lynch & Park ch. 4, 6; Corke ch. 15; Tedrake, Robotic Manipulation"
+- id: M5
+  title: Vision-Language Models and Vision-Language-Action Models
+  lectures: "L26–L37"
+  color: red
+  outcome: >-
+    Develop intelligent multimodal systems that combine vision, language and generative AI for
+    industrial analytics and reporting, and fine-tune vision-language-action models that turn
+    instructions into robot actions.
+  topics: >-
+    CLIP; VLM architectures (LLaVA, Qwen3-VL, PaliGemma); VLMs for defect description and
+    reports; open-vocabulary grounding; VLMs as planners; VLAs (RT-2, OpenVLA, Octo, π0, π0.5,
+    SmolVLA, GR00T); fine-tuning, sim-to-real, benchmarks and safety.
+  reading: "Paper list on the Resources page"
+- id: M6
+  title: "Case Studies: AOI/SPI and VLA-driven Industrial Cells"
+  lectures: "L38–L42"
+  color: grey
+  outcome: >-
+    Analyze, evaluate and develop AI-based AOI and SPI systems for electronics manufacturing
+    inspection and quality assurance, including a VLM-based inspect-and-sort robot cell.
+  topics: >-
+    AOI and SPI fundamentals; PCB inspection and defect classification; zero-shot anomaly
+    detection with VLMs; SMT case studies; industry expert lecture.
+  reading: "R5; WinCLIP; lecture notes"

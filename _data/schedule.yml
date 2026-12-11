@@ -1,0 +1,451 @@
+# ---------------------------------------------------------------------------
+# THE COURSE SCHEDULE. Edit this file to change the Schedule page.
+# Each week has a list of lectures and a list of events.
+# For a lecture you can fill in:
+#   date:   e.g. "Mon 12 Jan"
+#   slides: a file you uploaded, e.g. /assets/slides/L01.pdf, or a full link
+#           (Google Slides, Drive, ...). Leave "" until ready.
+#   video:  a full YouTube link, e.g. https://www.youtube.com/watch?v=XXXX
+#   notes:  any extra link (notebook, handout). Leave "" if none.
+# Event types: lab, due, exam, project, holiday.
+# ---------------------------------------------------------------------------
+- week: 1
+  dates: "TBA"
+  lectures:
+    - number: 1
+      module: M1
+      title: "Course overview: Vision AI in industry and robotics; the perception–reasoning–action loop"
+      date: "TBA"
+      reading: "T1 ch. 1"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 2
+      module: M1
+      title: "Industrial vision systems and machine vision in manufacturing"
+      date: "TBA"
+      reading: "T1 ch. 1; R5"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 3
+      module: M1
+      title: "Anatomy of a robot manipulator: joints, workspace, end effector, gripper (meet the SO-101)"
+      date: "TBA"
+      reading: "Corke ch. 1"
+      slides: ""
+      video: ""
+      notes: ""
+  events: []
+- week: 2
+  dates: "TBA"
+  lectures:
+    - number: 4
+      module: M1
+      title: "Imaging hardware: cameras, lenses and illumination; digital images"
+      date: "TBA"
+      reading: "T1 ch. 2; R5"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 5
+      module: M1
+      title: "Industrial inspection workflows and a tour of today's VLM and VLA systems"
+      date: "TBA"
+      reading: ""
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 6
+      module: M2
+      title: "Colour spaces, filtering and thresholding"
+      date: "TBA"
+      reading: "T1 ch. 3; R1"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: lab
+      title: "E1 released: Imaging, calibration and scripted picking"
+      link: "/labs/e1/"
+- week: 3
+  dates: "TBA"
+  lectures:
+    - number: 7
+      module: M2
+      title: "Morphology, edges and contours"
+      date: "TBA"
+      reading: "T1 ch. 3; T3"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 8
+      module: M2
+      title: "Features and matching; classical detection and tracking with OpenCV"
+      date: "TBA"
+      reading: "T1 ch. 7; R1"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 9
+      module: M2
+      title: "Pinhole camera model, intrinsics and extrinsics, camera calibration"
+      date: "TBA"
+      reading: "T1 ch. 11; R3"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: due
+      title: "E1 check-off (ungraded setup lab)"
+      link: "/labs/e1/"
+- week: 4
+  dates: "TBA"
+  lectures:
+    - number: 10
+      module: M2
+      title: "Fiducial markers (ArUco, AprilTag) and PnP pose estimation"
+      date: "TBA"
+      reading: "Corke ch. 13"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 11
+      module: M2
+      title: "Stereo, depth cameras and point clouds"
+      date: "TBA"
+      reading: "T1 ch. 12; Corke ch. 14"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 12
+      module: M3
+      title: "Machine learning fundamentals and neural networks"
+      date: "TBA"
+      reading: "T2 ch. 6; R4"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: project
+      title: "Case study: team registration and proposal due"
+      link: "/submissions/"
+- week: 5
+  dates: "TBA"
+  lectures:
+    - number: 13
+      module: M3
+      title: "Convolutional neural networks"
+      date: "TBA"
+      reading: "T2 ch. 9; Prince ch. 10"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 14
+      module: M3
+      title: "Transfer learning and training practice for small industrial datasets"
+      date: "TBA"
+      reading: "R2"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 15
+      module: M3
+      title: "Object detection: the YOLO family"
+      date: "TBA"
+      reading: "R2"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: lab
+      title: "E2 released: Deep learning defect detection and pick-and-sort"
+      link: "/labs/e2/"
+- week: 6
+  dates: "TBA"
+  lectures:
+    - number: 16
+      module: M3
+      title: "Semantic and instance segmentation"
+      date: "TBA"
+      reading: "R2"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 17
+      module: M3
+      title: "Promptable segmentation: SAM and SAM 2"
+      date: "TBA"
+      reading: "SAM paper"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 18
+      module: M3
+      title: "Vision Transformers and self-supervised features (DINOv2)"
+      date: "TBA"
+      reading: "Prince ch. 12; ViT, DINOv2 papers"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: due
+      title: "E2 due"
+      link: "/labs/e2/"
+- week: 7
+  dates: "TBA"
+  lectures:
+    - number: 19
+      module: M3
+      title: "Explainable and trustworthy AI for industrial inspection"
+      date: "TBA"
+      reading: ""
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 20
+      module: M4
+      title: "Robot kinematics in brief: forward and inverse kinematics, URDF"
+      date: "TBA"
+      reading: "Lynch & Park ch. 4, 6"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 21
+      module: M4
+      title: "Eye-in-hand vs eye-to-hand cameras; hand–eye calibration"
+      date: "TBA"
+      reading: "Corke ch. 15"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: exam
+      title: "Mid-semester exam (90 min, open book): M1–M3. Date as per the timetable"
+      link: "/syllabus/#evaluation"
+- week: 8
+  dates: "TBA"
+  lectures:
+    - number: 22
+      module: M4
+      title: "Classical vision-guided grasp-and-place pipeline"
+      date: "TBA"
+      reading: "Tedrake, Robotic Manipulation"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 23
+      module: M4
+      title: "Imitation learning I: teleoperation, LeRobot datasets and behaviour cloning"
+      date: "TBA"
+      reading: "Tedrake, imitation learning chapter"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 24
+      module: M4
+      title: "Imitation learning II: ACT (action chunking with transformers), with the LeRobot ACT notebook"
+      date: "TBA"
+      reading: "ACT / ALOHA paper"
+      slides: ""
+      video: ""
+      notes: "https://colab.research.google.com/github/huggingface/notebooks/blob/main/lerobot/training-act.ipynb"
+  events:
+    - type: lab
+      title: "E3 released: VLM inspection and language-grounded picking"
+      link: "/labs/e3/"
+- week: 9
+  dates: "TBA"
+  lectures:
+    - number: 25
+      module: M4
+      title: "Imitation learning III: Diffusion Policy; evaluating policies by success rate"
+      date: "TBA"
+      reading: "Diffusion Policy paper"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 26
+      module: M5
+      title: "Contrastive vision–language pretraining (CLIP)"
+      date: "TBA"
+      reading: "CLIP paper"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 27
+      module: M5
+      title: "VLM architectures: LLaVA, Qwen3-VL, PaliGemma"
+      date: "TBA"
+      reading: "LLaVA, Qwen3-VL papers"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: due
+      title: "E3 due"
+      link: "/labs/e3/"
+    - type: lab
+      title: "E4 released: Teleoperation and imitation learning"
+      link: "/labs/e4/"
+    - type: project
+      title: "Case study: dataset and baseline due"
+      link: "/submissions/"
+- week: 10
+  dates: "TBA"
+  lectures:
+    - number: 28
+      module: M5
+      title: "Prompting VLMs for defect description and automated inspection reports"
+      date: "TBA"
+      reading: ""
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 29
+      module: M5
+      title: "Open-vocabulary detection and grounding (Grounding DINO, OWLv2); pointing (Molmo)"
+      date: "TBA"
+      reading: "Grounding DINO paper"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 30
+      module: M5
+      title: "VLMs as robot planners (SayCan)"
+      date: "TBA"
+      reading: "SayCan paper"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: due
+      title: "E4 due"
+      link: "/labs/e4/"
+- week: 11
+  dates: "TBA"
+  lectures:
+    - number: 31
+      module: M5
+      title: "VLMs as robot programmers (Code as Policies)"
+      date: "TBA"
+      reading: "Code as Policies paper"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 32
+      module: M5
+      title: "VLAs I: actions as tokens (RT-2) and cross-robot data (Open X-Embodiment)"
+      date: "TBA"
+      reading: "RT-2, Open X-Embodiment papers"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 33
+      module: M5
+      title: "VLAs II: open generalist policies (OpenVLA, Octo)"
+      date: "TBA"
+      reading: "OpenVLA, Octo papers"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: lab
+      title: "E5 released: Fine-tuning a vision-language-action model"
+      link: "/labs/e5/"
+- week: 12
+  dates: "TBA"
+  lectures:
+    - number: 34
+      module: M5
+      title: "VLAs III: flow-matching action heads (π0, π0.5), small VLAs (SmolVLA), GR00T"
+      date: "TBA"
+      reading: "π0, SmolVLA papers"
+      slides: ""
+      video: ""
+      notes: "https://colab.research.google.com/github/huggingface/notebooks/blob/main/lerobot/training-smolvla.ipynb"
+    - number: 35
+      module: M5
+      title: "Fine-tuning VLAs: LoRA, data scale and action chunking"
+      date: "TBA"
+      reading: "OpenVLA-OFT paper"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 36
+      module: M5
+      title: "Simulation, sim-to-real and benchmarks (LIBERO)"
+      date: "TBA"
+      reading: ""
+      slides: ""
+      video: ""
+      notes: ""
+  events: []
+- week: 13
+  dates: "TBA"
+  lectures:
+    - number: 37
+      module: M5
+      title: "Failure modes and safety of VLAs in industrial cells"
+      date: "TBA"
+      reading: ""
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 38
+      module: M6
+      title: "AOI and SPI fundamentals"
+      date: "TBA"
+      reading: "R5"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 39
+      module: M6
+      title: "PCB inspection and defect classification"
+      date: "TBA"
+      reading: "R5"
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: due
+      title: "E5 due"
+      link: "/labs/e5/"
+    - type: lab
+      title: "E6 released: AOI with VLMs and robotic reject handling"
+      link: "/labs/e6/"
+- week: 14
+  dates: "TBA"
+  lectures:
+    - number: 40
+      module: M6
+      title: "Zero-shot anomaly detection with VLMs"
+      date: "TBA"
+      reading: "WinCLIP paper"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 41
+      module: M6
+      title: "Case studies in SMT manufacturing; a VLA-driven inspect-and-sort cell"
+      date: "TBA"
+      reading: "Lecture notes"
+      slides: ""
+      video: ""
+      notes: ""
+    - number: 42
+      module: M6
+      title: "Industry expert lecture and course wrap-up"
+      date: "TBA"
+      reading: ""
+      slides: ""
+      video: ""
+      notes: ""
+  events:
+    - type: due
+      title: "E6 due"
+      link: "/labs/e6/"
+    - type: project
+      title: "Case study: final demo and report"
+      link: "/submissions/"
