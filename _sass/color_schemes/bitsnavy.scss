@@ -1,0 +1,21 @@
+// "BITS Navy" colour scheme: navy primary, gold accent, light backgrounds.
+// Change the two colours below to restyle the whole site.
+$bits-navy: #1f3a68;
+$bits-gold: #f2a900;
+
+$color-scheme: light;
+$body-background-color: $white;
+$body-heading-color: #14274a;
+$body-text-color: #333a45;
+$link-color: $bits-navy;
+$nav-child-link-color: #333a45;
+$sidebar-color: #f4f6fa;
+$base-button-color: #f7f8fb;
+$btn-primary-color: $bits-navy;
+$code-background-color: #f6f8fb;
+$feedback-color: darken($sidebar-color, 3%);
+$table-background-color: $white;
+$search-background-color: $white;
+$search-result-preview-color: #333a45;
+
+@import "./vendor/accessible-pygments/github-light";
