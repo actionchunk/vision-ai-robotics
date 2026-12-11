@@ -2,9 +2,9 @@
 # Course details shown across the site. Replace every "TBA" or "#" when known.
 # A link left as "#" shows up on the site as "link coming soon".
 # ---------------------------------------------------------------------------
-code: "TBA"                       # course number from the timetable
+code: "ME G554"
 title: "Vision AI for Industrial Applications"
-short_title: "Vision AI for Robotics"
+short_title: "Vision AI for Robotics/Industrial Application"
 institute: "BITS Pilani, Pilani Campus"
 semester: "Second Semester 2026-27"
 start_date: "TBA"                 # first lecture, e.g. "Mon 11 Jan 2027"
