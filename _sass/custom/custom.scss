@@ -137,7 +137,7 @@ $bits-gold: #f2a900;
   background-image: none;
 }
 .site-button svg { fill: $white; }
-.site-title { font-size: 1.25rem !important; line-height: 1.3; font-weight: 600; }
+.site-title { font-size: 0.9rem !important; line-height: 1.15; font-weight: 600; padding-top: 0.25rem; padding-bottom: 0.25rem; }
 
 // Gold rule under the top search bar
 .main-header { border-bottom: 3px solid $bits-gold; }

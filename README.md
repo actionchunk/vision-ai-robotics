@@ -1,6 +1,6 @@
-# Vision AI for Robotics: course website
+# Vision AI for Robotics/Industrial Application: course website
 
-Website for **Vision AI for Industrial Applications** (Vision AI for Robotics), BITS Pilani,
+Website for **Vision AI for Industrial Applications** (Vision AI for Robotics/Industrial Application), BITS Pilani,
 Second Semester 2026-27.
 
 **Live site:** https://actionchunk.github.io/vision-ai-robotics/

@@ -2,10 +2,10 @@
 # Site-wide settings. You rarely need to touch this file.
 # Course details you edit often (links, room, dates) live in _data/course.yml.
 # ---------------------------------------------------------------------------
-title: Vision AI for Robotics
-tagline: Vision AI for Industrial Applications · BITS Pilani · Second Semester 2026-27
+title: Vision AI for Robotics/Industrial Application
+tagline: ME G554 · Vision AI for Industrial Applications · BITS Pilani · Second Semester 2026-27
 description: >-
-  Course website for Vision AI for Industrial Applications (Vision AI for Robotics),
+  Course website for Vision AI for Industrial Applications (Vision AI for Robotics/Industrial Application),
   BITS Pilani, Pilani Campus: schedule, lectures, labs on the SO-101 arm with LeRobot,
   videos, and hardware guides.
 author: Instructor-in-Charge, Vision AI for Industrial Applications

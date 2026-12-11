@@ -5,12 +5,12 @@ nav_order: 1
 permalink: /
 seo:
   type: Course
-  name: Vision AI for Robotics
+  name: Vision AI for Robotics/Industrial Application
 ---
 
-# Vision AI for Robotics
+# Vision AI for Robotics/Industrial Application
 {: .mb-2 }
-{{ site.data.course.title }} · {{ site.data.course.institute }} · {{ site.data.course.semester }}
+{{ site.data.course.code }} · {{ site.data.course.title }} · {{ site.data.course.institute }} · {{ site.data.course.semester }}
 {: .fs-5 .fw-300 }
 
 How do robots see, understand instructions and act? This course goes from cameras and classical
